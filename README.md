@@ -7,7 +7,7 @@ Hamsters in balls, grappling, swinging and smashing into each other in mid-air. 
 | Your computer | Click to download |
 |---|---|
 | **Mac** | [**Download for Mac**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-9/Ball2-playable-9-Mac.zip) (420 MB) |
-| **Linux** | [**Download for Linux**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-9/Ball2-playable-9-Linux.tar.gz) (325 MB) |
+| **Linux** | [**Download for Linux**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-9/Ball2-playable-9-Linux.tar.gz) (361 MB) |
 | **Windows** | Not available yet |
 
 Everyone who plays together needs the same version. New to it? Start with **Tutorial and practice** in the main menu.
@@ -28,7 +28,7 @@ There is no installer: unpack it and play.
 
 1. Download the Linux file above and unpack it: `tar xf Ball2-*-Linux.tar.gz`
 2. Run `Ball2.sh` in the new folder.
-3. It needs a graphics card with an up-to-date Vulkan driver.
+3. It needs a graphics card and driver with Vulkan 1.1 or newer. If it says a Vulkan device could not be created, update your graphics driver first.
 
 ## Controls
 
@@ -41,7 +41,7 @@ There is no installer: unpack it and play.
 | Dodge | Q, E | D-pad left, right |
 | Pause | Esc | Menu |
 
-Keys can be changed in Settings. If the game runs slowly, turn on **Low spec** in Settings > Graphics.
+Keys can be changed in Settings. On Linux, the first start takes a few seconds longer: the game tests your graphics card and chooses the quality. If it still runs slowly, turn on **Low spec** in Settings > Graphics.
 
 ## Playing online
 
