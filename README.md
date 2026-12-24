@@ -12,7 +12,7 @@ Hamsters in balls, grappling, swinging and smashing into each other in mid-air. 
 
 Everyone who plays together needs the same version. New to it? Start with **Tutorial and practice** in the main menu.
 
-**Please try playing against someone on another computer,** on the same network or over Steam. That has hardly been tested, so it is where your reports help most. [Report a problem](https://github.com/Tom1tk/ball2-beta/issues/new)
+**Please try playing against someone on another computer,** on the same network or over Steam. Nobody has tried that yet, so it is where your reports help most. [Report a problem](https://github.com/Tom1tk/ball2-beta/issues/new)
 
 # Installing
 
@@ -58,4 +58,4 @@ Download the new version and delete the old folder. Your settings are kept.
 
 ## Telling us about a problem
 
-Say which version you have (it is in the file's name), Windows, Mac or Linux, your graphics card, what you were doing and what happened. A screenshot helps.
+Say which version you have (it is in the file's name), Mac or Linux, your graphics card, what you were doing and what happened. A screenshot helps.
