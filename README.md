@@ -2,15 +2,19 @@
 
 Hamsters in balls, grappling, swinging and smashing into each other in mid-air. This page has the test builds.
 
-## Download playable-9
+## Download playable-10
 
 | Your computer | Click to download |
 |---|---|
-| **Mac** | [**Download for Mac**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-9/Ball2-playable-9-Mac.zip) (420 MB) |
-| **Linux** | [**Download for Linux**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-9/Ball2-playable-9-Linux.tar.gz) (361 MB) |
+| **Linux** | [**Download for Linux**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-10/Ball2-playable-10-Linux.tar.gz) (332 MB) |
+| **Mac** | playable-10 is not ready for the Mac yet. [**Download playable-9 for Mac**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-9/Ball2-playable-9-Mac.zip) (420 MB) |
 | **Windows** | Not available yet |
 
-Everyone who plays together needs the same version. New to it? Start with **Tutorial and practice** in the main menu.
+Everyone who plays together needs the same version, so playable-9 and playable-10 cannot join each other. To play with someone on a Mac, use [playable-9 for Linux](https://github.com/Tom1tk/ball2-beta/releases/download/playable-9/Ball2-playable-9-Linux.tar.gz).
+
+**New in playable-10:** faster without a blurrier picture, anti-aliasing choices and a frame rate counter. [All changes](https://github.com/Tom1tk/ball2-beta/releases/tag/playable-10)
+
+New to it? Start with **Tutorial and practice** in the main menu.
 
 **Please try playing against someone on another computer,** on the same network or over Steam. Nobody has tried that yet, so it is where your reports help most. [Report a problem](https://github.com/Tom1tk/ball2-beta/issues/new)
 
@@ -41,7 +45,7 @@ There is no installer: unpack it and play.
 | Dodge | Q, E | D-pad left, right |
 | Pause | Esc | Menu |
 
-Keys can be changed in Settings. On Linux, the first start takes a few seconds longer: the game tests your graphics card and chooses the quality. If it still runs slowly, turn on **Low spec** in Settings > Graphics.
+Keys can be changed in Settings. On Linux, the first start takes a few seconds longer: the game tests your graphics card and chooses the quality. If it still runs slowly, turn on **Low spec** in Settings > Graphics. In playable-10, **Show FPS** in the same place shows the frame rate; please send it along if you report slow play.
 
 ## Playing online
 
