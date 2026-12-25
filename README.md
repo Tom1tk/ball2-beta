@@ -2,17 +2,17 @@
 
 Hamsters in balls, grappling, swinging and smashing into each other in mid-air. This page has the test builds.
 
-## Download playable-10
+## Download playable-11
 
 | Your computer | Click to download |
 |---|---|
-| **Linux** | [**Download for Linux**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-10/Ball2-playable-10-Linux.tar.gz) (332 MB) |
-| **Mac** | [**Download for Mac**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-10/Ball2-playable-10-Mac.zip) (380 MB) |
+| **Linux** | [**Download for Linux**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-11/Ball2-playable-11-Linux.tar.gz) (335 MB) |
+| **Mac** | [**Download for Mac**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-11/Ball2-playable-11-Mac.zip) (383 MB) |
 | **Windows** | Not available yet |
 
 Everyone who plays together needs the same version.
 
-**New in playable-10:** faster without a blurrier picture, anti-aliasing choices and a frame rate counter. [All changes](https://github.com/Tom1tk/ball2-beta/releases/tag/playable-10)
+**New in playable-11:** redrawn hamsters, a sad face after losing, a new icon and start-up picture. [All changes](https://github.com/Tom1tk/ball2-beta/releases/tag/playable-11)
 
 New to it? Start with **Tutorial and practice** in the main menu.
 
@@ -45,7 +45,7 @@ There is no installer: unpack it and play.
 | Dodge | Q, E | D-pad left, right |
 | Pause | Esc | Menu |
 
-Keys can be changed in Settings. The first start takes a few seconds longer: the game tests your graphics card and chooses the quality. If it still runs slowly, turn on **Low spec** in Settings > Graphics. In playable-10, **Show FPS** in the same place shows the frame rate; please send it along if you report slow play.
+Keys can be changed in Settings. The first start takes a few seconds longer: the game tests your graphics card and chooses the quality. If it still runs slowly, turn on **Low spec** in Settings > Graphics. **Show FPS** in the same place shows the frame rate; please send it along if you report slow play.
 
 ## Playing online
 
