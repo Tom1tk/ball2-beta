@@ -6,13 +6,13 @@ Hamsters in balls, grappling, swinging and smashing into each other in mid-air. 
 
 | Your computer | Version | Click to download |
 |---|---|---|
-| **Linux** | playable-12 | [**Download for Linux**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-12/Ball2-playable-12-Linux.tar.gz) (343 MB) |
-| **Mac** | playable-12 | [**Download for Mac**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-12/Ball2-playable-12-Mac.zip) (391 MB) |
+| **Linux** | playable-14 | [**Download for Linux**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-14/Ball2-playable-14-Linux.tar.gz) (343 MB) |
+| **Mac** | playable-14 | [**Download for Mac**](https://github.com/Tom1tk/ball2-beta/releases/download/playable-14/Ball2-playable-14-Mac.zip) (392 MB) |
 | **Windows** | | Not available yet |
 
 Everyone who plays together needs the same version.
 
-**New in playable-12:** a new look with real shadows, and detailed graphics settings. [All changes](https://github.com/Tom1tk/ball2-beta/releases/tag/playable-12)
+**New in playable-14:** damage numbers on the ball that was hit, sharp text and edges, a new HUD layout with a UI size setting, and an FPS counter. [All changes](https://github.com/Tom1tk/ball2-beta/releases/tag/playable-14)
 
 New to it? Start with **Tutorial and practice** in the main menu.
 
@@ -59,6 +59,8 @@ Everyone needs the same version of the game.
 ## Updating or removing
 
 Download the new version and delete the old folder. Your settings are kept.
+
+**Credits** in the main menu says who made the game. The licences of other software in it are in `Ball2/Content/Legal/Licences.txt`.
 
 ## Telling us about a problem
 
